@@ -143,7 +143,7 @@ main {
 
 .cards-instrutores {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 28px;
     max-width: 1200px;
     margin: 0 auto;
@@ -330,5 +330,335 @@ footer p {
 
     .pessoas {
         height: 220px;
+    }
+}
+
+/* ----------------------------------------------------------------------------------------- */
+
+/* css-cursos */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    color: #B3ECE8;
+}
+
+nav a:hover {
+    color: #7028A0 !important;
+    font-weight: bold;
+    border-bottom: 2px solid #7028A0;
+    padding-bottom: 5px;
+}
+
+.pagina_atual {
+    color: #FFFFFF !important;
+    font-weight: bold;
+    border-bottom: 2px solid blueviolet;
+    padding-bottom: 5px;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: #51485C;
+}
+
+main {
+    width: 100%;
+}
+
+.categorias {
+    padding: 55px 8%;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+
+.categorias > h2,
+.catalogo-cursos > h2 {
+    margin: 0 0 15px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: normal;
+    color: #009B90;
+}
+
+.lista-categorias {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 35px auto 0;
+}
+
+.categoria {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0 0 25px 0;
+    background-color: #F5F1F8;
+    border: 1px solid #E8DDF0;
+    border-radius: 15px;
+    color: #51485C;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(65, 35, 85, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.categoria:hover {
+    transform: translateY(-6px);
+    border-color: #009B90;
+    box-shadow: 0 8px 20px rgba(0, 155, 144, 0.16);
+}
+
+.categoria-img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.categoria-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.categoria h3 {
+    margin: 0 18px 10px;
+    font-family: "Roboto", sans-serif;
+    color: #7028A0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.categoria p {
+    margin: 0 18px;
+    font-family: "Roboto", sans-serif;
+    color: #51485C;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.catalogo-cursos {
+    padding: 60px 8%;
+    background-color: #B3ECE8;
+}
+
+.catalogo-cursos > h2 {
+    color: #7028A0;
+    text-align: center;
+}
+
+.subtitulo-catalogo {
+    margin: 0 0 45px;
+    color: #51485C;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.grupo-cursos {
+    max-width: 1200px;
+    margin: 0 auto 55px;
+    scroll-margin-top: 25px;
+}
+
+.grupo-cursos:last-child {
+    margin-bottom: 0;
+}
+
+.titulo-categoria {
+    margin: 0 0 25px;
+    padding: 5px 0 5px 15px;
+    border-left: 5px solid #7028A0;
+    font-family: 'Times New Roman', Times, serif;
+    color: #009B90;
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.lista-cursos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.curso-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background-color: #F5F1F8;
+    border: 1px solid #E8DDF0;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(65, 35, 85, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.curso-card:hover {
+    transform: translateY(-5px);
+    border-color: #009B90;
+    box-shadow: 0 8px 20px rgba(0, 155, 144, 0.18);
+}
+
+.curso-card > img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.curso-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    padding: 20px;
+}
+
+.curso-area {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #B3ECE8;
+    color: #009B90;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.curso-conteudo h4 {
+    margin: 0 0 12px;
+    font-family: "Roboto", sans-serif;
+    color: #7028A0;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.curso-conteudo > p {
+    margin: 0 0 20px;
+    font-family: "Roboto", sans-serif;
+    color: #51485C;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.curso-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    margin-bottom: 20px;
+    color: #009B90;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.curso-info span {
+    padding: 6px 10px;
+    background-color: #FFFFFF;
+    border: 1px solid #009B90;
+    border-radius: 6px;
+}
+
+.botao-curso {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #7028A0;
+    border-radius: 8px;
+    background-color: #7028A0;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.botao-curso:hover {
+    background-color: #009B90;
+    border-color: #009B90;
+}
+
+@media (max-width: 1100px) {
+    .lista-categorias {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .lista-cursos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .categorias,
+    .catalogo-cursos {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+@media (max-width: 650px) {
+    .lista-categorias {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .lista-cursos {
+        grid-template-columns: 1fr;
+    }
+
+    .categorias,
+    .catalogo-cursos {
+        padding: 40px 20px;
+    }
+
+    header {
+        padding-top: 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-right: 75px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 550px) {
+    .catalogo-cursos {
+        padding: 35px 20px;
     }
 }
