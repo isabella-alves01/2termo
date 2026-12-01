@@ -1,0 +1,38 @@
+.caixa-login {
+    background-color: #F0FBFB;
+    width: 300px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.caixa-login h1 {
+    color: #009B90;
+}
+
+.caixa-login p {
+    color: #51485C;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.caixa-login input {
+    width: 90%;
+    padding: 8px;
+}
+
+.caixa-login button {
+    background-color: #7f15a0;
+    color: #FFFFFF;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.caixa-login a {
+    color: #7f15a0;
+    text-decoration: none;
+    font-weight: bold;
+}

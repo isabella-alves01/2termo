@@ -1,0 +1,334 @@
+header {
+    background-color: #009B90;
+    padding: 30px 20px; 
+    margin-top: 0;
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 20px 0; 
+}
+
+.Nextlevel {
+    color: #00FFE7;
+    font-size: 3.5rem; 
+    font-weight: 900;
+    font-style: normal;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav {
+    display: flex;
+    justify-content: center; 
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    color: #B3ECE8;
+}
+
+nav a:hover {
+    color: #7028A0 !important;
+    font-weight: bold;
+    border-bottom: 2px solid #7028A0;
+    padding-bottom: 5px;
+}
+
+.pagina_atual {
+    color: rgb(255, 255, 255) !important;
+    font-weight: bold;
+    border-bottom: 2px solid blueviolet;
+    padding-bottom: 5px;
+}
+
+main {
+    width: 100%;
+    font-family: "Roboto", sans-serif;
+}
+
+.AprendaPresencial {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    min-height: 450px;
+    padding: 0;
+    background-color: #B3ECE8;
+}
+
+.texto-aprenda {
+    width: 45%;
+    padding: 55px 0 55px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.texto-aprenda h2 {
+    margin: 0 0 20px;
+    color: #7028A0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: normal;
+}
+
+.texto-aprenda p {
+    margin: 0 0 25px;
+    color: #51485C;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.texto-aprenda button {
+    padding: 13px 25px;
+    border: 2px solid #7028A0;
+    border-radius: 8px;
+    background-color: #7028A0;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.texto-aprenda button:hover {
+    background-color: #009B90;
+    border-color: #009B90;
+}
+
+.imagem-aprenda {
+    width: 55%;
+    overflow: hidden;
+    border-radius: 0;
+    box-shadow: none;
+    clip-path: polygon(35% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+.pessoas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.area-instrutores {
+    padding: 55px 8% 65px;
+    margin: 0;
+    background-color: #B3ECE8;
+    text-align: center;
+}
+
+.titulo-sobre {
+    margin: 0 0 20px;
+    color: #009B90;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: normal;
+}
+
+.titulo-instrutores01 {
+    margin: 0 0 20px;
+    color: #009B90;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: normal;
+    text-align: left;
+}
+
+.cards-instrutores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-instrutores {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #E8DDF0;
+    border-radius: 14px;
+    background-color: #F5F1F8;
+    box-shadow: 0 4px 14px rgba(65, 35, 85, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-instrutores:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(65, 35, 85, 0.14);
+}
+
+header.titulo-instrutores {
+    padding: 18px 12px;
+    background-color: #7028A0;
+    color: white;
+}
+
+header.titulo-instrutores h3 {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.card-instrutores img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.caixa-login {
+    background-color: #F0FBFB;
+    width: 300px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+header.cabecalho-cadastro {
+    background-color: transparent;
+    padding: 0;
+    margin-bottom: 15px;
+}
+
+header.cabecalho-cadastro h1 {
+    color: #009B90;
+    margin: 0;
+}
+
+.caixa-login h1 {
+    color: #009B90;
+}
+
+.caixa-login p {
+    color: #51485C;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.caixa-login input {
+    width: 90%;
+    padding: 8px;
+}
+
+.caixa-login button {
+    background-color: #7f15a0;
+    color: #FFFFFF;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.caixa-login a {
+    color: #7f15a0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #009B90;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 50px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+}
+
+footer .Nextlevel {
+    font-size: 1.2rem;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 900px) {
+    .AprendaPresencial {
+        padding: 0;
+    }
+
+    .texto-aprenda {
+        padding: 45px 0 45px 5%;
+    }
+
+    .texto-aprenda h2 {
+        font-size: 35px;
+    }
+
+    .texto-aprenda p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    .AprendaPresencial {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0;
+        gap: 0;
+    }
+
+    .texto-aprenda {
+        width: 100%;
+        padding: 40px 6%;
+    }
+
+    .imagem-aprenda {
+        width: 100%;
+        clip-path: none;
+    }
+
+    .texto-aprenda h2 {
+        font-size: 34px;
+    }
+
+    .pessoas {
+        height: 280px;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        padding-top: 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-right: 75px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 450px) {
+    .texto-aprenda h2 {
+        font-size: 30px;
+    }
+
+    .texto-aprenda p {
+        font-size: 14px;
+    }
+
+    .pessoas {
+        height: 220px;
+    }
+}
