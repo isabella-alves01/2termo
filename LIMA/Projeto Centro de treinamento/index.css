@@ -662,3 +662,224 @@ main {
         padding: 35px 20px;
     }
 }
+
+/* 
+--------------------------------------------------------------------------------------------------------------------------- */
+
+/* 
+CSS-sobre */
+
+.titulo-sobre{
+    color:  #009B90;
+    padding: 30px 20px; 
+    margin-top: 0;
+    text-align: center;
+
+
+}
+
+
+.titulo-historia{
+   color:#7028A0; 
+   margin-top: 0;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+
+
+}
+
+.botao-sobre {
+
+    display: block;
+    margin: 20px auto;
+
+
+    color: #7028A0;
+    background-color: #00FFE7;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 50px; 
+
+}
+
+.botao-sobre:hover {
+    background-color: #00e6d0;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(134, 58, 206, 0.2);
+}
+
+
+.titulo-img{
+    color:  #009B90;
+    padding: 30px 20px; 
+    margin-top: 0;
+
+}
+
+/* ---------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* css-equipe */
+
+.area-equipe {
+    padding: 55px 8% 65px;
+    margin: 0;
+    background-color: #B3ECE8;
+    text-align: center;
+}
+
+.titulo-equipe {
+    margin: 0 0 25px;
+    color: #009B90;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: normal;
+    text-align: left;
+}
+
+.cards-equipe {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+.card-equipe {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #E8DDF0;
+    border-radius: 14px;
+    background-color: #F5F1F8;
+    box-shadow: 0 4px 14px rgba(65, 35, 85, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-equipe:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(65, 35, 85, 0.14);
+}
+
+.cabecalho-card {
+    padding: 18px 12px;
+    margin: 0;
+    background-color: #7028A0;
+    color: white;
+    text-align: center;
+}
+
+.cabecalho-card h3 {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.card-equipe img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    margin: 0;
+}
+
+.card-equipe p {
+    padding: 18px 16px;
+    margin: 0;
+    color: #51485C;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.botao-instru {
+    display: inline-block;
+    margin: 20px auto;
+    padding: 12px 28px;
+    background: #00FFE7;
+    color: #7028A0;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-instru:hover {
+    background: #00e6d0;
+    transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------------------------------------------------------------------------
+ */
+
+ /* css-contato
+  */
+
+  .caixa-contato {
+    background-color: #F0FBFB;
+    width: 380px;
+    max-width: 90%;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(65, 35, 85, 0.08);
+}
+
+.caixa-contato h2 {
+    color: #009B90;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+    margin: 0 0 10px;
+}
+
+.subtitulo-contato {
+    color: #51485C;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.caixa-contato form p {
+    color: #51485C;
+    text-align: left;
+    margin: 15px 0 5px 5%;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.caixa-contato input,
+.caixa-contato textarea {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #B3ECE8;
+    border-radius: 6px;
+    font-family: "Roboto", sans-serif;
+}
+
+.caixa-contato button {
+    margin-top: 20px;
+    background-color: #7028A0;
+    color: #FFFFFF;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.caixa-contato button:hover {
+    background-color: #009B90;
+}
+
+.info-contato {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #B3ECE8;
+    font-size: 13px;
+    color: #51485C;
+}
+
+.info-contato p {
+    margin: 5px 0;
+}
