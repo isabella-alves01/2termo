@@ -242,3 +242,4 @@ SELECT * FROM alunos
 
 DELETE FROM alunos WHERE id_aluno = 7
 
+-- Nosso banco de dados
