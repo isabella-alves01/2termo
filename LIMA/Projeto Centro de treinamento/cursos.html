@@ -6,23 +6,33 @@
     <link rel="stylesheet" href="index.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Faster+One&family=Racing+Sans+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <title>NextLevel - Cursos</title>
 </head>
 <body>
-    <header>
-        <h1>
-            <span class="Nextlevel">NEXT LEVEL</span>
-        </h1>
-        <nav>
-            <a href="index.html">PAGINA INICIAL</a>
-            <a href="login.html">LOGIN</a>
-            <a href="cursos.html" class="pagina_atual">CURSOS</a>
-            <a href="sobre.html">SOBRE</a>
-            <a href="equipe.html">NOSSA EQUIPE</a>
-            <a href="contato.html">CONTATO</a>
-        </nav>
+    <header id="mensagem-topo" class="alerta-topo" style="display: none;">
+        <span id="texto-mensagem"></span>
+        <button type="button" onclick="fecharMensagem()" class="fechar-alerta">X</button>
     </header>
+
+    <section class="topo-site">
+        <header class="header-container">
+            <h1 class="logo-pill">
+                <a href="index.html" class="Nextlevel">
+                    <span class="logo-next">NEXT</span><span class="logo-level">LEVEL</span>
+                </a>
+            </h1>
+            <nav class="menu-central">
+                <a href="index.html">PAGINA INICIAL</a>
+                <a href="cursos.html" class="pagina_atual">CURSOS</a>
+                <a href="sobre.html">SOBRE</a>
+                <a href="equipe.html">NOSSA EQUIPE</a>
+                <a href="contato.html">CONTATO</a>
+            </nav>
+
+            <a href="login.html" class="botao-login-header">LOGIN</a>
+        </header>
+    </section>
 
 <main>
 
@@ -67,7 +77,6 @@
             Aprenda no seu ritmo e amplie suas oportunidades.
         </p>
 
-        
         <section class="grupo-cursos" id="automacao">
             <h3 class="titulo-categoria">Automação</h3>
 
@@ -90,7 +99,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Programação braços robóticos')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -111,7 +120,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Lógica controle industrial')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -132,7 +141,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Circuitos ar comprimido')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -153,14 +162,13 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Sensores ambientes inteligentes')">Inscreva-se</a>
                     </div>
                 </article>
 
             </div>
         </section>
 
-        
         <section class="grupo-cursos" id="saude">
             <h3 class="titulo-categoria">Saúde</h3>
 
@@ -183,7 +191,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Suporte básico vida')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -204,7 +212,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Assistência clínica prática')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -225,7 +233,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Atendimento clínico humanizado')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -246,14 +254,13 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Segurança medicação clínica')">Inscreva-se</a>
                     </div>
                 </article>
 
             </div>
         </section>
 
-        
         <section class="grupo-cursos" id="industria">
             <h3 class="titulo-categoria">Indústria</h3>
 
@@ -276,7 +283,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Proteção ambiente industrial')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -297,7 +304,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Diagnóstico reparo máquinas')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -318,7 +325,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Controle processos fabris')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -339,14 +346,13 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Fluxo materiais fabris')">Inscreva-se</a>
                     </div>
                 </article>
 
             </div>
         </section>
 
-        
         <section class="grupo-cursos" id="tecnologia">
             <h3 class="titulo-categoria">Tecnologia</h3>
 
@@ -369,7 +375,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Criação sistemas modernos')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -390,7 +396,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Defesa redes sistemas')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -411,7 +417,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Desenvolvimento software prático')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -432,7 +438,7 @@
                             <span>Presencial</span>
                         </div>
 
-                        <a href="#" class="botao-curso">Inscreva-se</a>
+                        <a href="#" class="botao-curso" onclick="inscreverCurso(event, 'Automação insights dados')">Inscreva-se</a>
                     </div>
                 </article>
 
@@ -444,9 +450,29 @@
 </main>
         
 <footer>
-    <p><span class="NextLevel">NEXT LEVEL</span> © 2026 - Todos os direitos reservados.</p>
+    <p><span class="NextLevel">NEXTLEVEL</span> © 2026 - Todos os direitos reservados.</p>
     <p>contato@nextlevel.com.br | Ensino 100% Presencial</p>
 </footer>
 
+<script>
+    function mostrarMensagem(texto) {
+        const caixa = document.getElementById("mensagem-topo");
+        const paragrafo = document.getElementById("texto-mensagem");
+
+        paragrafo.textContent = texto;
+        caixa.style.display = "flex";
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function fecharMensagem() {
+        document.getElementById("mensagem-topo").style.display = "none";
+    }
+
+    function inscreverCurso(event, nomeCurso) {
+        event.preventDefault();
+        mostrarMensagem("Interesse registrado no curso: " + nomeCurso + "! Faça login ou cadastre-se para concluir sua matrícula.");
+    }
+</script>
 </body>
 </html>

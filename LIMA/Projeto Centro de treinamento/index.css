@@ -1,54 +1,161 @@
-header {
-    background-color: #009B90;
-    padding: 30px 20px; 
-    margin-top: 0;
-    position: relative;
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
     width: 100%;
-    text-align: center;
+    overflow-x: hidden;
 }
 
-header h1 {
-    margin: 0 0 20px 0; 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
 }
 
-.Nextlevel {
-    color: #00FFE7;
-    font-size: 3.5rem; 
-    font-weight: 900;
-    font-style: normal;
-    font-family: 'Times New Roman', Times, serif;
-}
-
-nav {
-    display: flex;
-    justify-content: center; 
-    gap: 25px;
-}
-
-nav a {
-    text-decoration: none;
+body {
     font-family: "Roboto", sans-serif;
-    font-size: 12px;
-    color: #B3ECE8;
-}
-
-nav a:hover {
-    color: #7028A0 !important;
-    font-weight: bold;
-    border-bottom: 2px solid #7028A0;
-    padding-bottom: 5px;
-}
-
-.pagina_atual {
-    color: rgb(255, 255, 255) !important;
-    font-weight: bold;
-    border-bottom: 2px solid blueviolet;
-    padding-bottom: 5px;
+    color: #51485C;
 }
 
 main {
     width: 100%;
     font-family: "Roboto", sans-serif;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+header.alerta-topo {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #7028A0;
+    color: #FFFFFF;
+    padding: 14px 5%;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    border-bottom: 3px solid #00FFE7;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+.fechar-alerta {
+    background-color: #00FFE7;
+    color: #7028A0;
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 15px;
+    flex-shrink: 0;
+}
+
+.fechar-alerta:hover {
+    background-color: #FFFFFF;
+}
+
+.topo-site {
+    background-color: #009B90;
+    padding: 18px 5%;
+    margin-top: 0;
+    position: relative;
+    width: 100%;
+    border-bottom: 4px solid #7028A0;
+}
+
+header.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+header.header-container h1.logo-pill {
+    margin: 0;
+    padding: 12px 28px;
+    flex-shrink: 0;
+}
+
+.Nextlevel {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.logo-next {
+    font-family: 'Racing Sans One', sans-serif;
+    color: #FFFFFF;
+    letter-spacing: 1.5px;
+    margin-right: 2px;
+}
+
+.logo-level {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900;
+    color: #00FFE7;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 255, 231, 0.35);
+}
+
+nav.menu-central {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: nowrap;
+}
+
+nav.menu-central a {
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #B3ECE8;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+nav.menu-central a:hover {
+    color: #FFFFFF !important;
+    border-bottom: 2px solid #7028A0;
+}
+
+.pagina_atual {
+    color: #FFFFFF !important;
+    font-weight: bold;
+    border-bottom: 2px solid #00FFE7 !important;
+}
+
+.botao-login-header {
+    background-color: #7028A0;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.botao-login-header:hover {
+    background-color: #00FFE7;
+    color: #7028A0;
+    transform: translateY(-2px);
 }
 
 .AprendaPresencial {
@@ -97,6 +204,11 @@ main {
     transition: background-color 0.3s, border-color 0.3s;
 }
 
+.texto-aprenda button a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
 .texto-aprenda button:hover {
     background-color: #009B90;
     border-color: #009B90;
@@ -122,14 +234,6 @@ main {
     margin: 0;
     background-color: #B3ECE8;
     text-align: center;
-}
-
-.titulo-sobre {
-    margin: 0 0 20px;
-    color: #009B90;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 42px;
-    font-weight: normal;
 }
 
 .titulo-instrutores01 {
@@ -169,6 +273,7 @@ header.titulo-instrutores {
     padding: 18px 12px;
     background-color: #7028A0;
     color: white;
+    border-bottom: none;
 }
 
 header.titulo-instrutores h3 {
@@ -185,6 +290,15 @@ header.titulo-instrutores h3 {
     object-fit: cover;
 }
 
+.card-instrutores p {
+    padding: 16px;
+    margin: 0;
+    color: #51485C;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+}
+
 .caixa-login {
     background-color: #F0FBFB;
     width: 300px;
@@ -194,10 +308,12 @@ header.titulo-instrutores h3 {
     border-radius: 10px;
 }
 
+header.cabecalho-login,
 header.cabecalho-cadastro {
     background-color: transparent;
     padding: 0;
     margin-bottom: 15px;
+    border-bottom: none;
 }
 
 header.cabecalho-cadastro h1 {
@@ -207,6 +323,7 @@ header.cabecalho-cadastro h1 {
 
 .caixa-login h1 {
     color: #009B90;
+    margin: 0 0 10px;
 }
 
 .caixa-login p {
@@ -227,165 +344,17 @@ header.cabecalho-cadastro h1 {
     border: none;
     border-radius: 5px;
     font-weight: bold;
+    cursor: pointer;
+}
+
+.caixa-login button:hover {
+    background-color: #009B90;
 }
 
 .caixa-login a {
     color: #7f15a0;
     text-decoration: none;
     font-weight: bold;
-}
-
-footer {
-    background-color: #009B90;
-    color: #FFFFFF;
-    text-align: center;
-    padding: 20px 10px;
-    margin-top: 50px;
-    font-family: 'Roboto', sans-serif;
-    font-size: 0.9rem;
-}
-
-footer .Nextlevel {
-    font-size: 1.2rem;
-}
-
-footer p {
-    margin: 5px 0;
-}
-
-@media (max-width: 900px) {
-    .AprendaPresencial {
-        padding: 0;
-    }
-
-    .texto-aprenda {
-        padding: 45px 0 45px 5%;
-    }
-
-    .texto-aprenda h2 {
-        font-size: 35px;
-    }
-
-    .texto-aprenda p {
-        font-size: 15px;
-    }
-}
-
-@media (max-width: 700px) {
-    .AprendaPresencial {
-        flex-direction: column;
-        align-items: stretch;
-        padding: 0;
-        gap: 0;
-    }
-
-    .texto-aprenda {
-        width: 100%;
-        padding: 40px 6%;
-    }
-
-    .imagem-aprenda {
-        width: 100%;
-        clip-path: none;
-    }
-
-    .texto-aprenda h2 {
-        font-size: 34px;
-    }
-
-    .pessoas {
-        height: 280px;
-    }
-}
-
-@media (max-width: 650px) {
-    header {
-        padding-top: 10px;
-    }
-
-    header h1 {
-        font-size: 25px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        padding-right: 75px;
-    }
-
-    nav a {
-        font-size: 11px;
-    }
-}
-
-@media (max-width: 450px) {
-    .texto-aprenda h2 {
-        font-size: 30px;
-    }
-
-    .texto-aprenda p {
-        font-size: 14px;
-    }
-
-    .pessoas {
-        height: 220px;
-    }
-}
-
-/* ----------------------------------------------------------------------------------------- */
-
-/* css-cursos */
-
-* {
-    box-sizing: border-box;
-}
-
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    overflow-x: hidden;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 20px;
-}
-
-nav {
-    display: flex;
-    gap: 18px;
-}
-
-nav a {
-    text-decoration: none;
-    font-family: "Roboto", sans-serif;
-    font-size: 12px;
-    color: #B3ECE8;
-}
-
-nav a:hover {
-    color: #7028A0 !important;
-    font-weight: bold;
-    border-bottom: 2px solid #7028A0;
-    padding-bottom: 5px;
-}
-
-.pagina_atual {
-    color: #FFFFFF !important;
-    font-weight: bold;
-    border-bottom: 2px solid blueviolet;
-    padding-bottom: 5px;
-}
-
-body {
-    font-family: "Roboto", sans-serif;
-    color: #51485C;
-}
-
-main {
-    width: 100%;
 }
 
 .categorias {
@@ -606,99 +575,28 @@ main {
     border-color: #009B90;
 }
 
-@media (max-width: 1100px) {
-    .lista-categorias {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .lista-cursos {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .categorias,
-    .catalogo-cursos {
-        padding-left: 5%;
-        padding-right: 5%;
-    }
-}
-
-@media (max-width: 650px) {
-    .lista-categorias {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
-    .lista-cursos {
-        grid-template-columns: 1fr;
-    }
-
-    .categorias,
-    .catalogo-cursos {
-        padding: 40px 20px;
-    }
-
-    header {
-        padding-top: 10px;
-    }
-
-    header h1 {
-        font-size: 25px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        padding-right: 75px;
-    }
-
-    nav a {
-        font-size: 11px;
-    }
-}
-
-@media (max-width: 550px) {
-    .catalogo-cursos {
-        padding: 35px 20px;
-    }
-}
-
-/* 
---------------------------------------------------------------------------------------------------------------------------- */
-
-/* 
-CSS-sobre */
-
-.titulo-sobre{
-    color:  #009B90;
-    padding: 30px 20px; 
+.titulo-sobre {
+    color: #009B90;
+    padding: 30px 20px;
     margin-top: 0;
     text-align: center;
-
-
 }
 
-
-.titulo-historia{
-   color:#7028A0; 
-   margin-top: 0;
-   font-family: Georgia, 'Times New Roman', Times, serif;
-
-
+.titulo-historia {
+    color: #7028A0;
+    margin-top: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .botao-sobre {
-
     display: block;
     margin: 20px auto;
-
-
     color: #7028A0;
     background-color: #00FFE7;
     padding: 12px 28px;
     border: none;
-    border-radius: 50px; 
-
+    border-radius: 50px;
+    cursor: pointer;
 }
 
 .botao-sobre:hover {
@@ -707,17 +605,11 @@ CSS-sobre */
     box-shadow: 0 6px 10px rgba(134, 58, 206, 0.2);
 }
 
-
-.titulo-img{
-    color:  #009B90;
-    padding: 30px 20px; 
+.titulo-img {
+    color: #009B90;
+    padding: 30px 20px;
     margin-top: 0;
-
 }
-
-/* ---------------------------------------------------------------------------------------------------------------------------------------- */
-
-/* css-equipe */
 
 .area-equipe {
     padding: 55px 8% 65px;
@@ -732,6 +624,14 @@ CSS-sobre */
     font-family: 'Times New Roman', Times, serif;
     font-size: 42px;
     font-weight: normal;
+    text-align: left;
+}
+
+.texto-intro-equipe {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    color: #51485C;
+    font-size: 16px;
     text-align: left;
 }
 
@@ -792,6 +692,68 @@ CSS-sobre */
     text-align: left;
 }
 
+.area-valores {
+    padding: 55px 8%;
+    background-color: #F0FBFB;
+    text-align: center;
+}
+
+.titulo-valores {
+    margin: 0 0 35px;
+    color: #7028A0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 36px;
+    font-weight: normal;
+}
+
+.cards-valores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-valor {
+    background-color: #FFFFFF;
+    padding: 25px 20px;
+    border-radius: 12px;
+    border-top: 4px solid #009B90;
+    box-shadow: 0 4px 12px rgba(65, 35, 85, 0.06);
+}
+
+.card-valor h3 {
+    color: #009B90;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-valor p {
+    color: #51485C;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.chamada-equipe {
+    background-color: #7028A0;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.chamada-equipe h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 34px;
+    margin: 0 0 10px;
+}
+
+.chamada-equipe p {
+    color: #F5F1F8;
+    font-size: 16px;
+    margin: 0 0 10px;
+}
+
 .botao-instru {
     display: inline-block;
     margin: 20px auto;
@@ -809,13 +771,7 @@ CSS-sobre */
     transform: translateY(-2px);
 }
 
-/* --------------------------------------------------------------------------------------------------------------------------------
- */
-
- /* css-contato
-  */
-
-  .caixa-contato {
+.caixa-contato {
     background-color: #F0FBFB;
     width: 380px;
     max-width: 90%;
@@ -882,4 +838,152 @@ CSS-sobre */
 
 .info-contato p {
     margin: 5px 0;
+}
+
+footer {
+    background-color: #009B90;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.9rem;
+}
+
+footer .Nextlevel,
+footer .NextLevel {
+    font-size: 1.2rem;
+    color: #00FFE7;
+    font-weight: 900;
+    font-family: 'Racing Sans One', sans-serif;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 1100px) {
+    .lista-categorias,
+    .lista-cursos,
+    .cards-instrutores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .categorias,
+    .catalogo-cursos {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+@media (max-width: 900px) {
+    header.header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav.menu-central {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .AprendaPresencial {
+        padding: 0;
+    }
+
+    .texto-aprenda {
+        padding: 45px 0 45px 5%;
+    }
+
+    .texto-aprenda h2 {
+        font-size: 35px;
+    }
+
+    .texto-aprenda p {
+        font-size: 15px;
+    }
+
+    .cards-equipe,
+    .cards-valores {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .AprendaPresencial {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0;
+        gap: 0;
+    }
+
+    .texto-aprenda {
+        width: 100%;
+        padding: 40px 6%;
+    }
+
+    .imagem-aprenda {
+        width: 100%;
+        clip-path: none;
+    }
+
+    .texto-aprenda h2 {
+        font-size: 34px;
+    }
+
+    .pessoas {
+        height: 280px;
+    }
+}
+
+@media (max-width: 650px) {
+    .lista-categorias,
+    .lista-cursos,
+    .cards-instrutores {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .categorias,
+    .catalogo-cursos {
+        padding: 40px 20px;
+    }
+
+    header.header-container h1.logo-pill {
+        padding: 10px 22px;
+    }
+
+    .Nextlevel {
+        font-size: 1.6rem;
+    }
+
+    nav.menu-central a {
+        font-size: 11px;
+    }
+
+    .botao-login-header {
+        padding: 10px 22px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 550px) {
+    .catalogo-cursos {
+        padding: 35px 20px;
+    }
+}
+
+@media (max-width: 450px) {
+    .texto-aprenda h2 {
+        font-size: 30px;
+    }
+
+    .texto-aprenda p {
+        font-size: 14px;
+    }
+
+    .pessoas {
+        height: 220px;
+    }
 }
