@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nome": "Torno CMC",
+    "setor": "Usinagem",
+    "status": "operacional"
+  },
+  {
+    "id": 2,
+    "nome": "Fresadora Ferramenteira",
+    "setor": "Usinagem",
+    "status": "manuntencao"
+  },
+  {
+    "id": 3,
+    "nome": "Prenca 50T",
+    "setor": "Estamparia",
+    "status": "operacional"
+  }
+]
