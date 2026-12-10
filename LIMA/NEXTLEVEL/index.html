@@ -9,19 +9,29 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
 <body>
-    <header>
-        <h1>
-            <span class="Nextlevel">NEXT LEVEL</span>
-        </h1>
-        <nav>
-            <a href="index.html" class="pagina_atual">PAGINA INICIAL</a>
-            <a href="login.html">LOGIN</a>
-            <a href="cursos.html">CURSOS</a>
-            <a href="sobre.html">SOBRE</a>
-            <a href="equipe.html">NOSSA EQUIPE</a>
-            <a href="contato.html">CONTATO</a>
-        </nav>
+    <header id="mensagem-topo" class="alerta-topo">
+        <span id="texto-mensagem"></span>
+        <button type="button" onclick="fecharMensagem()" class="fechar-alerta">X</button>
     </header>
+
+    <section class="topo-site">
+        <header class="header-container">
+            <h1 class="logo-pill">
+                <a href="index.html" class="Nextlevel">
+                    <span class="logo-next">NEXT</span><span class="logo-level">LEVEL</span>
+                </a>
+            </h1>
+            <nav class="menu-central">
+                <a href="index.html" class="pagina_atual">PAGINA INICIAL</a>
+                <a href="cursos.html">CURSOS</a>
+                <a href="sobre.html">SOBRE</a>
+                <a href="equipe.html">NOSSA EQUIPE</a>
+                <a href="contato.html">CONTATO</a>
+            </nav>
+
+            <a href="login.html" class="botao-login-header">LOGIN</a>
+        </header>
+    </section>
 
 <main>
 
@@ -93,7 +103,7 @@
 
         <div class="cards-instrutores">
 
-            <div class="card-instrutores">
+            <article class="card-instrutores">
                 <header class="titulo-instrutores">
                     <h3>Mariana Silva</h3>
                 </header>
@@ -102,9 +112,9 @@
 
                 <p>Mariana Silva, de 34 anos, é Especialista em Liderança Ágil e Inovação na Nextlevel, onde 
                 atua no desenvolvimento de metodologias práticas voltadas para a capacitação profissional.</p>
-            </div>
+            </article>
 
-            <div class="card-instrutores">
+            <article class="card-instrutores">
                 <header class="titulo-instrutores">
                     <h3>Rafael Mendes</h3>
                 </header>
@@ -113,9 +123,9 @@
 
                 <p>Rafael Mendes, de 38 anos, é Especialista em Tecnologia e Automação Industrial na Nextlevel, onde atua no
                 desenvolvimento de soluções digitais e na capacitação prática para o mercado moderno.</p>
-            </div>
+            </article>
 
-            <div class="card-instrutores">
+            <article class="card-instrutores">
                 <header class="titulo-instrutores">
                     <h3>Camila Costa</h3>
                 </header>
@@ -124,10 +134,9 @@
 
                 <p>Camila Costa, de 31 anos, é Especialista em Sustentabilidade e Gestão Ambiental na Nextlevel, onde atua no desenvolvimento de projetos
                 ecológicos e na capacitação prática voltada para a transformação verde no mercado.</p>
-            </div>
+            </article>
         
-        
-        <div class="card-instrutores">
+            <article class="card-instrutores">
                 <header class="titulo-instrutores">
                     <h3>Ricardo Oliveira</h3>
                 </header>
@@ -137,30 +146,59 @@
                 <p>Ricardo Oliveira, de 35 anos, é Especialista em Saúde e Atendimento Clínico na Nextlevel,
                 onde atua na formação prática e humanizada de profissionais preparados para cuidar de pessoas
                 na linha de frente.</p>
+            </article>
         </div>
 
     </section>
 
-    <div class="caixa-login">
-        <h1>Área do Aluno</h1>
-        <p>Digite seus dados para entrar:</p>
+    <section class="caixa-login">
+        <header class="cabecalho-login">
+            <h1>Área do Aluno</h1>
+            <p>Digite seus dados para entrar:</p>
+        </header>
 
         <p>E-mail:</p>
-        <input type="email" placeholder="Seu e-mail">
+        <input type="email" id="campo-email" placeholder="Seu e-mail">
 
         <p>Senha:</p>
-        <input type="password" placeholder="Sua senha">
+        <input type="password" id="campo-senha" placeholder="Sua senha">
 
         <br><br>
-        <button>Entrar</button>
+        <button type="button" onclick="fazerLogin()">Entrar</button>
 
         <p>Ainda não tem conta? <a href="login.html">Cadastre-se aqui</a></p>
-    </div>
+    </section>
 </main>
 <footer>
-    <p><span class="NextLevel">NEXT LEVEL</span> © 2026 - Todos os direitos reservados.</p>
+    <p><span class="NextLevel">NEXTLEVEL</span> © 2026 - Todos os direitos reservados.</p>
     <p>contato@nextlevel.com.br | Ensino 100% Presencial</p>
 </footer>
 
+<script>
+    function mostrarMensagem(texto) {
+        const caixa = document.getElementById("mensagem-topo");
+        const paragrafo = document.getElementById("texto-mensagem");
+
+        paragrafo.textContent = texto;
+        caixa.style.display = "flex";
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function fecharMensagem() {
+        document.getElementById("mensagem-topo").style.display = "none";
+    }
+
+    function fazerLogin() {
+        const email = document.getElementById("campo-email").value.trim();
+        const senha = document.getElementById("campo-senha").value.trim();
+
+        if (email === "" || senha === "") {
+            mostrarMensagem("Atenção: preencha seu e-mail e sua senha para entrar!");
+        } else {
+            mostrarMensagem("Bem-vindo(a) à Nextlevel, " + email + "! Login realizado com sucesso.");
+        }
+    }
+</script>
 </body>
 </html>

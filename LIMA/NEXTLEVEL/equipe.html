@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Faster+One&family=Racing+Sans+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>NextLevel - Nossa Equipe</title>
+</head>
+<body>
+    <header id="mensagem-topo" class="alerta-topo" style="display: none;">
+        <span id="texto-mensagem"></span>
+        <button type="button" onclick="fecharMensagem()" class="fechar-alerta">X</button>
+    </header>
+
+    <section class="topo-site">
+        <header class="header-container">
+            <h1 class="logo-pill">
+                <a href="index.html" class="Nextlevel">
+                    <span class="logo-next">NEXT</span><span class="logo-level">LEVEL</span>
+                </a>
+            </h1>
+            <nav class="menu-central">
+                <a href="index.html">PAGINA INICIAL</a>
+                <a href="cursos.html">CURSOS</a>
+                <a href="sobre.html">SOBRE</a>
+                <a href="equipe.html" class="pagina_atual">NOSSA EQUIPE</a>
+                <a href="contato.html">CONTATO</a>
+            </nav>
+
+            <a href="login.html" class="botao-login-header">LOGIN</a>
+        </header>
+    </section>
+
+    <main>
+        <section class="area-equipe">
+            <h2 class="titulo-equipe">Nossa equipe</h2>
+            <p class="texto-intro-equipe">Conheça os profissionais dedicados que fazem a NextLevel acontecer todos os dias, unindo experiência de mercado, acolhimento e ensino prático.</p>
+
+            <div class="cards-equipe">
+                <article class="card-equipe">
+                    <header class="cabecalho-card">
+                        <h3>Diretor</h3>
+                    </header>
+                    <img src="imagens/Diretor.png" alt="Henrique Almeida">
+                    <p><strong>Henrique Almeida, 45 anos — Fundador e Diretor Geral:</strong> Com 20 anos de experiência em gestão, idealizou e liderou a criação da nova sede da NextLevel.</p>
+                </article>
+
+                <article class="card-equipe">
+                    <header class="cabecalho-card">
+                        <h3>Coordenador</h3>
+                    </header>
+                    <img src="imagens/Cordenador.png" alt="Bruno Carvalho">
+                    <p><strong>Bruno Carvalho, 34 anos — Coordenador Técnico:</strong> Com 10 anos na área técnica, garante a qualidade e o bom funcionamento de toda a metodologia e estrutura.</p>
+                </article>
+
+                <article class="card-equipe">
+                    <header class="cabecalho-card">
+                        <h3>Instrutora</h3>
+                    </header>
+                    <img src="imagens/Instrutora.png" alt="Juliana Ribeiro">
+                    <p><strong>Juliana Ribeiro, 38 anos — Instrutora Especialista:</strong> Com 15 anos de experiência prática, conduz os treinamentos com didática clara e foco em resultados.</p>
+                </article>
+
+                <article class="card-equipe">
+                    <header class="cabecalho-card">
+                        <h3>Secretária</h3>
+                    </header>
+                    <img src="imagens/Atendente.png" alt="Beatriz Nogueira">
+                    <p><strong>Beatriz Nogueira, 26 anos — Responsável pelo Atendimento:</strong> Cuida do acolhimento, suporte e experiência de quem chega à NextLevel.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="area-valores">
+            <h2 class="titulo-valores">Por que aprender com a gente?</h2>
+
+            <div class="cards-valores">
+                <article class="card-valor">
+                    <h3>Acompanhamento Real</h3>
+                    <p>Turmas reduzidas para que nossos instrutores tirem suas dúvidas de perto em cada etapa.</p>
+                </article>
+
+                <article class="card-valor">
+                    <h3>Vivência de Mercado</h3>
+                    <p>Quem ensina na NextLevel atua na área e traz exemplos reais do dia a dia profissional.</p>
+                </article>
+
+                <article class="card-valor">
+                    <h3>Ambiente Acolhedor</h3>
+                    <p>Da recepção à sala de aula, toda a equipe trabalha para você se sentir seguro e motivado.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="chamada-equipe">
+            <h2>Quer conversar com nossa equipe?</h2>
+            <p>Tire suas dúvidas sobre os cursos ou agende uma visita para conhecer nossa nova sede.</p>
+            <a href="contato.html" class="botao-instru" onclick="falarComEquipe(event)">Falar com a Equipe</a>
+        </section>
+    </main>
+
+    <footer>
+        <p><span class="NextLevel">NEXTLEVEL</span> © 2026 - Todos os direitos reservados.</p>
+        <p>contato@nextlevel.com.br | Ensino 100% Presencial</p>
+    </footer>
+
+    <script>
+        function mostrarMensagem(texto) {
+            const caixa = document.getElementById("mensagem-topo");
+            const paragrafo = document.getElementById("texto-mensagem");
+
+            paragrafo.textContent = texto;
+            caixa.style.display = "flex";
+
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function fecharMensagem() {
+            document.getElementById("mensagem-topo").style.display = "none";
+        }
+
+        function falarComEquipe(event) {
+            event.preventDefault();
+            mostrarMensagem("Nossa equipe está pronta para atender você! Redirecionando para o formulário de contato...");
+            setTimeout(function () {
+                window.location.href = "contato.html";
+            }, 1800);
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
