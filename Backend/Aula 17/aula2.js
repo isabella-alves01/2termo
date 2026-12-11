@@ -2,7 +2,7 @@ const busca = require('./aula1');
 
 
 function buscarPorId(maquinas, id) {
-    const encontrada = maquinas.find((m) => m,id === id);
+    const encontrada = maquinas.find((m) => m.id === id);
     return encontrada ?? null;
 }
 

@@ -1,20 +1,26 @@
 [
   {
     "id": 1,
-    "nome": "Torno CMC",
-    "setor": "Usinagem",
+    "nome": "Torno CNC",
+    "setor": "usinagem",
     "status": "operacional"
   },
   {
     "id": 2,
     "nome": "Fresadora Ferramenteira",
-    "setor": "Usinagem",
-    "status": "manuntencao"
+    "setor": "usinagem",
+    "status": "operacional"
   },
   {
     "id": 3,
-    "nome": "Prenca 50T",
-    "setor": "Estamparia",
+    "nome": "Presa 200T Chinellato",
+    "setor": "Estampagem Pesada",
+    "status": "manutencao"
+  },
+  {
+    "id": 5,
+    "nome": "Guilhotina",
+    "setor": "Corte",
     "status": "operacional"
   }
 ]
