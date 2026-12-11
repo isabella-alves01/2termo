@@ -46,3 +46,11 @@ atualizarMaquina(3, {
     status: "manutencao",
     id: 436457
 });
+
+
+
+// RESUMO FEITO DURANTE A EXPLIÇÃO DO PROFESSOR, PARA COMPREENDER MELHOR----------------------------------------
+
+// Esse código serve para atualizar as informações de uma máquina cadastrada no sistema, mantendo seu ID original protegido. Primeiro, ele carrega os dados do arquivo maquinas.json e utiliza o método .findIndex() para localizar a máquina pelo ID. Se não encontrar, apresenta um aviso. Caso encontre, verifica se alguém está tentando alterar o ID e bloqueia essa mudança por segurança. Depois, utiliza o operador ... (spread) para juntar as informações antigas com as novas, mantendo os dados que não foram modificados. Por fim, salva as alterações no arquivo JSON.
+
+// Exemplo do dia a dia: imagine que um funcionário precise atualizar o nome, o setor e o status de uma máquina da fábrica. O sistema permite essas alterações, mas impede que o número de identificação original seja trocado, evitando erros e mantendo o controle correto do cadastro.
