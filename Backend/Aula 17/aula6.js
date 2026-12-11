@@ -1,38 +1,38 @@
-const fs = require('node:fs');
-const path = require('node:path');
+const fs = require('node:fs'); // puxa o módulo que mexe nos arquivos (lê, cria, edita)
+const path = require('node:path'); // puxa o módulo que ajeita os caminhos das pastas
 
-const lista = path.join(__dirname, 'maquinas.json');
+const lista = path.join(__dirname, 'maquinas.json'); // junta a pasta atual com o nome do arquivo pra achar o maquinas.json
  
 
 function carregarDados() {
     //Trecho base para carregamentos de array json
-    if (!fs.existsSync(lista)) return[];
-    const texto = fs.readFileSync(lista, 'utf-8');
-    if(!texto.trim()) return [];
-    return JSON.parse(texto);
+    if (!fs.existsSync(lista)) return[]; // se o arquivo ainda não existir, devolve uma lista vazia pra não quebrar
+    const texto = fs.readFileSync(lista, 'utf-8'); // lê tudo que tá escrito dentro do arquivo em formato de texto
+    if(!texto.trim()) return []; // se o arquivo tiver vazio ou só com espaços, devolve uma lista vazia também
+    return JSON.parse(texto); // transforma o texto JSON de volta pra uma lista (array) que o JS entende
 }
 function salvarMaquinas(maquinas) {
-    fs.writeFileSync(lista, JSON.stringify(maquinas, null, 2), 'utf-8');
+    fs.writeFileSync(lista, JSON.stringify(maquinas, null, 2), 'utf-8'); // transforma a lista em texto JSON bonitinho e grava tudo no arquivo
 }
  
 
 //trecho de atualização (update) ↓
 function atualizarStatus (id, novoStatus) {
-   const maquinas = carregarDados();
-   const maquina = maquinas.find((m) => m.id === id);
+   const maquinas = carregarDados(); // carrega a lista atual de máquinas salvas
+   const maquina = maquinas.find((m) => m.id === id); // procura na lista a máquina que tem o ID exato que a gente passou
 
 
-if(!maquina) {
-    console.warn(`[AVISO] Maquina com id ${id} nao foi encontrada`);
-    return false;
+if(!maquina) { // se não achar nenhuma máquina com esse ID, entra aqui
+    console.warn(`[AVISO] Maquina com id ${id} nao foi encontrada`); // avisa no terminal que o ID não existe
+    return false; // cancela a função e sai fora
 }
 
-const statusAnterior = maquina.status;
+const statusAnterior = maquina.status; // guarda o status antigo só pra mostrar no aviso depois
 maquina.status = novoStatus; //faz a alteração em memória
 
-salvarMaquinas(maquinas);
-console.log(`[SUCESSO] Maquina ID ${id} alterada: '${statusAnterior}' -> '${novoStatus}'`);
-return true;
+salvarMaquinas(maquinas); // salva a lista atualizada lá no arquivo JSON
+console.log(`[SUCESSO] Maquina ID ${id} alterada: '${statusAnterior}' -> '${novoStatus}'`); // mostra no terminal que deu bom e o que mudou
+return true; // confirma que deu certo
 
 }
 
@@ -43,9 +43,5 @@ atualizarStatus(2, "operacional"); //Atualiza a máquina id 2
 atualizarStatus(999, "operacional") //Testa um ID não existe 
 
 
-
-// RESUMO FEITO DURANTE A EXPLIÇÃO DO PROFESSOR, PARA COMPREENDER MELHOR----------------------------------------
-
-// Esse código serve para atualizar o status de uma máquina cadastrada no sistema, permitindo alterar sua situação, por exemplo, de manutenção para operacional. Primeiro, ele carrega as informações do arquivo maquinas.json e utiliza o método .find() para localizar a máquina pelo ID. Se encontrar, guarda o status anterior e altera para o novo status. Depois, utiliza salvarMaquinas() para gravar a atualização no arquivo JSON. Caso não encontre a máquina, apresenta um aviso e cancela a operação.
-
-// Exemplo do dia a dia: imagine que uma máquina de uma fábrica estava em manutenção e voltou a funcionar. O funcionário informa o ID dela, e o sistema atualiza seu status para operacional, mant
+// RESUMO
+// Esse código atualiza o status de uma máquina que já tá cadastrada (tipo mudar de manutenção pra operacional). Ele puxa a lista de máquinas com o carregarDados() e usa o .find() pra achar a máquina pelo ID. Se achar, ele troca o status antigo pelo novo e salva tudo no arquivo usando o salvarMaquinas(). Se o ID não existir, ele dá um aviso no terminal e não mexe em nada.
